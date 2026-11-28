@@ -1,0 +1,10 @@
+[package]
+name = "hash-based-signature"
+version = "0.1.0"
+edition = "2024"
+default-run = "hash-based-signature"
+
+[dependencies]
+hex = "0.4.3"
+rand = "0.10.4"
+sha2 = "0.11.2"
